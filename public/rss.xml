@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Training Insights</title>
+    <link>https://your-site.lovable.app</link>
+    <description>Insights y análisis sobre IA empresarial, capacitación y transformación digital</description>
+    <language>es</language>
+    <lastBuildDate>Tue, 03 Feb 2026 13:29:27 GMT</lastBuildDate>
+    <atom:link href="https://your-site.lovable.app/rss.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title><![CDATA[Automatización Inteligente: Cómo Preparar a Tu Equipo para la Transformación]]></title>
+      <link>https://your-site.lovable.app/articulo/automatizacion-inteligente-como-preparar-a-tu-equipo-para-la-transformacion</link>
+      <guid isPermaLink="true">https://your-site.lovable.app/articulo/automatizacion-inteligente-como-preparar-a-tu-equipo-para-la-transformacion</guid>
+      <description><![CDATA[Tres pasos prácticos para implementar IA y automatización sin perder el factor humano]]></description>
+      <content:encoded><![CDATA[
+  
+    Automatización Inteligente: Cómo Preparar a Tu Equipo para la Transformación
+    Tres pasos prácticos para implementar IA y automatización sin perder el factor humano
+  
+
+  
+    La automatización con IA ya no es opcional: es la diferencia entre liderar tu industria o quedarte atrás. Pero el 70% de las iniciativas fallan por falta de preparación del equipo. La clave no está en la tecnología, sino en cómo capacitas a tu gente para usarla estratégicamente.
+  
+
+  
+    
+      1. Prioriza la E...]]></content:encoded>
+      <pubDate>Tue, 03 Feb 2026 13:28:45 GMT</pubDate>
+      <category>Automatización</category>
+    </item>
+    <item>
+      <title><![CDATA[Cambio cultural en IA: 3 pasos para vencer la resistencia de tu equipo]]></title>
+      <link>https://your-site.lovable.app/articulo/cambio-cultural-en-ia-3-pasos-para-vencer-la-resistencia-de-tu-equipo</link>
+      <guid isPermaLink="true">https://your-site.lovable.app/articulo/cambio-cultural-en-ia-3-pasos-para-vencer-la-resistencia-de-tu-equipo</guid>
+      <description><![CDATA[Cómo transformar la cultura organizacional para adoptar inteligencia artificial sin fricción]]></description>
+      <content:encoded><![CDATA[
+  
+    Cambio cultural en IA: 3 pasos para vencer la resistencia de tu equipo
+    Cómo transformar la cultura organizacional para adoptar inteligencia artificial sin fricción
+  
+
+  
+    El 70% de las iniciativas de transformación digital fallan por resistencia cultural, no por tecnología. Implementar IA requiere más que herramientas: necesitas cambiar mentalidades, eliminar miedos y alinear equipos hacia la innovación.
+  
+
+  
+    
+      1. Identifica y neutraliza resistencias desde el inicio
+  ...]]></content:encoded>
+      <pubDate>Tue, 03 Feb 2026 13:29:06 GMT</pubDate>
+      <category>Cambio Cultural</category>
+    </item>
+    <item>
+      <title><![CDATA[Cómo preparar a tu empresa para implementar IA: 3 fundamentos clave]]></title>
+      <link>https://your-site.lovable.app/articulo/como-preparar-a-tu-empresa-para-implementar-ia-3-fundamentos-clave</link>
+      <guid isPermaLink="true">https://your-site.lovable.app/articulo/como-preparar-a-tu-empresa-para-implementar-ia-3-fundamentos-clave</guid>
+      <description><![CDATA[Estrategias prácticas para integrar inteligencia artificial en tu organización sin caer en errores comunes]]></description>
+      <content:encoded><![CDATA[
+  
+    Cómo preparar a tu empresa para implementar IA: 3 fundamentos clave
+    Estrategias prácticas para integrar inteligencia artificial en tu organización sin caer en errores comunes
+  
+
+  
+    La inteligencia artificial ya no es opcional para las empresas competitivas. Sin embargo, el 60% de las implementaciones fracasan por falta de preparación estratégica. Adoptar IA requiere más que tecnología: necesitas equipos capacitados, procesos claros y una cultura organizacional preparada para el ...]]></content:encoded>
+      <pubDate>Tue, 03 Feb 2026 13:29:27 GMT</pubDate>
+      <category>IA en Empresas</category>
+    </item>
+  </channel>
+</rss>

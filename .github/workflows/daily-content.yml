@@ -1,0 +1,54 @@
+name: Daily Content Generation
+
+on:
+  schedule:
+    # Ejecutar todos los días a las 7:00 AM (hora Argentina/UTC-3)
+    # En UTC sería 10:00 AM
+    - cron: '0 10 * * *'
+
+  # Permitir ejecución manual
+  workflow_dispatch:
+
+jobs:
+  generate-content:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate daily content
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+          SITE_URL: ${{ secrets.SITE_URL || 'https://your-site.lovable.app' }}
+          SITE_NAME: ${{ secrets.SITE_NAME || 'AI Training Insights' }}
+          COMPANY_NAME: ${{ secrets.COMPANY_NAME || 'Your Company' }}
+          ARTICLES_PER_DAY: ${{ secrets.ARTICLES_PER_DAY || '3' }}
+          NOTIFICATION_WEBHOOK_URL: ${{ secrets.NOTIFICATION_WEBHOOK_URL }}
+        run: npm run generate
+
+      - name: Commit and push new articles
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add public/articles/* public/articles-metadata.json public/sitemap.xml public/rss.xml
+          git diff --staged --quiet || git commit -m "🤖 Auto-generate daily content - $(date +'%Y-%m-%d')"
+          git push
+
+      - name: Notify on failure
+        if: failure()
+        run: |
+          echo "❌ Content generation failed"
+          # Aquí podrías agregar notificación de error
